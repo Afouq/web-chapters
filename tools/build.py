@@ -140,6 +140,13 @@ def sidebar(cur):
     items = "".join(f'<a href="{ch_file(c["num"])}"{" class=\"on\"" if c["num"]==cur else ""}><span class="fi">&lt;&gt;</span>{ch_file(c["num"])}<small>{esc(c["title"])}</small></a>' for c in CH)
     return f'<aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div>{items}<div class="ex-folder">&#9656; assets</div></aside>'
 
+def dl_name(c):
+    return f"Chapter_{c['num']:02d}_" + "".join(ch if ch.isalnum() else "_" for ch in c["title"]).strip("_").replace("__","_") + ".pptx"
+
+def dl_size(c):
+    f = os.path.join(OUT, "downloads", dl_name(c))
+    return f"{os.path.getsize(f)/1048576:.1f} MB" if os.path.exists(f) else ""
+
 def chapter_page(c):
     TRY[0] = 0
     n = c["num"]
@@ -161,6 +168,7 @@ def chapter_page(c):
 <nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol>{toc}</ol></nav>
 {"".join(secs)}
 <section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list">{res}</ul></section>
+<section class="sec download" id="download"><h2><span class="sec-num">&#8681;</span>Download Chapter</h2><a class="dl-card glass" href="../downloads/{dl_name(c)}" download><span class="dl-ico">PPTX</span><span class="dl-txt"><b>Chapter {n}: {esc(c["title"])}</b><small>PowerPoint slides · {dl_size(c)}</small></span><span class="dl-btn">&#8681; Download</span></a></section>
 <div class="pager">{prev_}{next_}</div>
 </main></div>
 ''' + foot("../")
