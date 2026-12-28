@@ -273,3 +273,5 @@ button.run:hover{color:var(--bg);box-shadow:0 0 18px rgba(163,230,53,.45)}
 .dl-ico{font-family:var(--m);font-weight:600;font-size:.8rem;color:var(--white);background:linear-gradient(135deg,#F97316,#EA580C);padding:14px 10px;border-radius:10px;box-shadow:0 0 18px rgba(249,115,22,.3)}
 .dl-txt{display:flex;flex-direction:column;flex:1;min-width:180px}.dl-txt b{font-family:var(--h);font-weight:600}.dl-txt small{color:var(--grey);font-size:.82rem}
 .dl-btn{font-family:var(--m);font-weight:600;font-size:.85rem;color:var(--bg);background:linear-gradient(135deg,var(--cyan),var(--blue));padding:10px 16px;border-radius:10px}
+.dl-list{display:grid;gap:12px;max-width:720px}
+.dl-card.theme .dl-ico{background:linear-gradient(135deg,#1D4ED8,#22D3EE);box-shadow:0 0 18px rgba(34,211,238,.35)}
