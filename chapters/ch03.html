@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 3: Enhancing website with Image, Link and List | Web Development I</title>
+<meta name="description" content="Chapter 3 of Web Development I: Enhancing website with Image, Link and List">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html" class="on"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch03.html</div>
+<p class="ch-kicker mono">Chapter 03</p><h1>Enhancing website with Image, Link and List</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Working with Images</li><li>Adding images to website</li><li>HTML Block &amp; inline elements</li><li>HTML links</li><li>Lists in HTML5</li><li>Nested list</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-3-1"><span class="mono">3.1</span> Working with Images</a></li><li><a href="#s-3-2"><span class="mono">3.2</span> Adding Images to a Website</a></li><li><a href="#s-3-3"><span class="mono">3.3</span> HTML Block vs Inline elements</a></li><li><a href="#s-3-4"><span class="mono">3.4</span> HTML Links</a></li><li><a href="#s-3-5"><span class="mono">3.5</span> Lists in HTML5</a></li><li><a href="#s-3-6"><span class="mono">3.6</span> Nested List</a></li></ol></nav>
+<section class="sec" id="s-3-1"><h2><span class="sec-num">3.1</span>Working with Images</h2><ul class="pts"><li>Images can improve the design and the appearance of a web page.</li><li>Images can be used to present information in a more visual and attractive way.</li><li>Images include photos, drawings, diagrams, charts, and other graphics that convey visual information.</li><li>Images should support the purpose of the webpage or illustrate the content.</li></ul></section><section class="sec" id="s-3-2"><h2><span class="sec-num">3.2</span>Adding Images to a Website</h2><ul class="pts"><li>In HTML, images are defined with the <code>&lt;img&gt;</code> tag.</li><li>The <code>&lt;img&gt;</code> tag is empty.</li><li>It contains attributes only, no closing tag.</li><li>The src attribute specifies the URL (web address) of the image.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;img src=&quot;url&quot;&gt;</code></pre></div>
+<h3>Image Tag and Its Attributes</h3>
+<p><code>&lt;img&gt;</code>: the image tag is an empty HTML tag used to add an image to a webpage. The image tag includes attributes such as:</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody><tr><td>src</td><td>It identifies the image file being inserted</td></tr><tr><td>alt</td><td>It specifies alternate text in case the image cannot be displayed in a browser</td></tr><tr><td>height</td><td>It defines the height of an image in pixels</td></tr><tr><td>width</td><td>It defines the width of an image in pixels</td></tr></tbody></table></div>
+<h3>Image file formats</h3>
+<ul class="pts"><li><strong>JPEG</strong> (Joint Photographic Experts Group): the 16-bit JPEG format (usually written without the E) was designed with photographs in mind. It is capable of displaying millions of colors at once, without the need for dithering, allowing for the complex blend of hues that occur in photographic images.</li><li><strong>PNG</strong> (Portable Network Graphics): it contains a bitmap of indexed colors and uses lossless compression, similar to a GIF file but without copyright limitations. It was created as an open format to replace GIF. It also allows for a full range of color and better compression. It is the most used lossless image compression format on the Internet.</li></ul>
+<h3>Image Alternate text</h3>
+<p>The value of the alt attribute should describe the image.</p>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Image with alt text</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;img src=&quot;flowrs.jpg&quot; alt=&quot;Beautiful Flowers&quot; width=&quot;460&quot; height=&quot;345&quot;&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Image Dimensions and File Size</h3>
+<ul class="pts"><li><strong>Pixel</strong>: it is the smallest element of light or color on a device displaying images.</li><li>The common resolution for laptops is 1366 x 768 pixels.</li><li>The disadvantage of an image with a high resolution is that it also has a large file size.</li><li>Use graphic or photo editors to optimize an image with a large file size to reduce its file size and load time.</li></ul>
+<h3>Image Caption</h3>
+<p>The <code>&lt;figcaption&gt;</code> tag defines a caption for a <code>&lt;figure&gt;</code> element.</p>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Image caption</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;figure&gt;
+  &lt;img src=&quot;sunset.png&quot; height=&quot;300&quot;&gt;
+  &lt;figcaption&gt;Fig.1&lt;/figcaption&gt;
+&lt;/figure&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-3-3"><h2><span class="sec-num">3.3</span>HTML Block vs Inline elements</h2><h3>Block elements</h3>
+<ul class="pts"><li>Block elements take the available webpage full width.</li><li>Those elements always start with a new line.</li><li>Some examples of block elements are as follows: <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code> … <code>&lt;h6&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code></li><li>The <code>&lt;hr&gt;</code> is used to display a horizontal line across the web page.</li></ul>
+<div class="dg blk"><div class="blk-el">HTML Block Element</div><div class="blk-el">HTML Block Element</div><div class="blk-el">HTML Block Element</div></div>
+<h3>Inline elements</h3>
+<ul class="pts"><li>Inline elements take only the required width. Those elements do not start with a new line.</li><li>Some examples of inline elements are as follows: <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>.</li><li>Block element can contain inline elements but the opposite is not true.</li></ul>
+<div class="dg blk"><div class="blk-el"><span class="in-el">inline Element</span> <span class="in-el">inline Element</span></div><div class="blk-el">HTML Block Element</div><div class="blk-el"><span class="in-el">inline Element</span> <span class="in-el">inline Element</span> <span class="in-el">inline Element</span></div></div></section><section class="sec" id="s-3-4"><h2><span class="sec-num">3.4</span>HTML Links</h2><h3>Adding Links to a Webpage</h3>
+<ul class="pts"><li><strong>Hyperlink</strong>: it is a link on a webpage that allows users to navigate a website and move from one page to another.</li><li><strong>Link</strong>: it is text, an image, or other webpage content that visitors tap or click to instruct the browser to go to a location in a file.</li><li><strong>Text link</strong>: when text is coded as a hyperlink, it appears as underlined text in a color different from the rest of the webpage text. Text link is also known as hypertext link.</li><li><strong>Image link</strong>: it is used to indicate an image as a link and some websites display a border around the image.</li></ul>
+<h3>Anchor element</h3>
+<ul class="pts"><li>It is used to create a hyperlink on a webpage.</li><li>The <code>&lt;a&gt;</code> and <code>&lt;/a&gt;</code> are the start and the end tags.</li><li>Include the href attribute in the starting anchor tag to identify the webpage, email address, file, telephone number, or other content to access.</li><li>The value of the href attribute is the content for a link.</li></ul>
+<h3>Relative link</h3>
+<ul class="pts"><li>It is a hyperlink that links to other webpages within the same website.</li><li>It is created by using an anchor tag with an href attribute that designates the file name of the webpage or the path and the file name of the webpage.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;</code></pre></div>
+<h3>Absolute link</h3>
+<ul class="pts"><li>It is a hyperlink that links to other webpages outside of a website.</li><li>It is created using an anchor element with an href attribute that designates a website URL.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;a href=&quot;http://www.cengage.com&quot;&gt;Cengage&lt;/a&gt;</code></pre></div>
+<h3>Image link</h3>
+<p>Images can be used to link to another page within the site, another website, an email address, or a telephone number.</p>
+<h3>Email link</h3>
+<ul class="pts"><li>It is a hyperlink that links to an email address.</li><li>Use anchor elements to link to an email address by including the href attribute followed by &quot;mailto:&quot; and then the email address.</li></ul>
+<h3>HTML file path</h3>
+<p>A file path describes the location of a file in a web site&#x27;s folder structure. File paths are used when linking to external files, like: web pages, images, style sheets, JavaScript.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Path</th><th>Description</th></tr></thead><tbody><tr><td><code>&lt;img src=&quot;picture.jpg&quot;&gt;</code></td><td>The &quot;picture.jpg&quot; file is located in the same folder as the current page</td></tr><tr><td><code>&lt;img src=&quot;images/picture.jpg&quot;&gt;</code></td><td>The &quot;picture.jpg&quot; file is located in the images folder in the current folder</td></tr><tr><td><code>&lt;img src=&quot;/images/picture.jpg&quot;&gt;</code></td><td>The &quot;picture.jpg&quot; file is located in the images folder at the root of the current web</td></tr><tr><td><code>&lt;img src=&quot;../picture.jpg&quot;&gt;</code></td><td>The &quot;picture.jpg&quot; file is located in the folder one level up from the current folder</td></tr></tbody></table></div>
+<h3>Opening link in new tab/window</h3>
+<p>The target attribute specifies where to open the link. By setting it to &quot;_blank&quot;, you tell the browser to open it in a new tab or window (per user preference).</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;a href=&quot;example.com&quot; target=&quot;_blank&quot;&gt;Text Here &lt;/a&gt;</code></pre></div>
+<h3>Opening link in same tab/window</h3>
+<p>By setting the target attribute to &quot;_self&quot;, you tell the browser to open it in the same tab or window.</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;a href=&quot;example.com&quot; target=&quot;_self&quot;&gt;Text Here &lt;/a&gt;</code></pre></div></section><section class="sec" id="s-3-5"><h2><span class="sec-num">3.5</span>Lists in HTML5</h2><h3>Adding Lists</h3>
+<p><strong>List</strong>: it structures text into an itemized format. The different types of lists are:</p>
+<h3>Unordered list</h3>
+<ul class="pts"><li>It displays each item of information in no specific sequence.</li><li>The <code>&lt;ul&gt;</code> and <code>&lt;/ul&gt;</code> are the start and end tags for an unordered list.</li><li><code>&lt;li&gt;</code> and <code>&lt;/li&gt;</code> are the start and end list item tags.</li></ul>
+<p>The following code creates a bulleted list of two items:</p>
+<div class="tryit" id="try-3">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Unordered list</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;ul&gt;
+&lt;li&gt;First item&lt;/li&gt;
+&lt;li&gt;Second item&lt;/li&gt;
+&lt;/ul&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Ordered list</h3>
+<ul class="pts"><li>It displays information in a series using numbers or letters.</li><li>The <code>&lt;ol&gt;</code> and <code>&lt;/ol&gt;</code> are the start and end tags for an ordered list.</li><li><code>&lt;li&gt;</code> and <code>&lt;/li&gt;</code> are the start and end list item tags.</li></ul>
+<p>The following code creates a numbered list of two items:</p>
+<div class="tryit" id="try-4">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Ordered list</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;ol&gt;
+&lt;li&gt;First item&lt;/li&gt;
+&lt;li&gt;Second item&lt;/li&gt;
+&lt;/ol&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Definition List</h3>
+<ul class="pts"><li>A description list contains terms and descriptions.</li><li>The <code>&lt;dl&gt;</code> and <code>&lt;/dl&gt;</code> are the start and end tags for a description list.</li><li>Each term is marked within a pair of <code>&lt;dt&gt;</code> and <code>&lt;/dt&gt;</code> tags.</li><li>Each description or definition is marked between a pair of <code>&lt;dd&gt;</code> and <code>&lt;/dd&gt;</code> tags.</li></ul>
+<p>The following code creates a description list of two terms and definitions:</p>
+<div class="tryit" id="try-5">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Description list</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;dl&gt;
+&lt;dt&gt;First term&lt;/dt&gt;
+&lt;dd&gt;First definition&lt;/dd&gt;
+&lt;dt&gt;Second term&lt;/dt&gt;
+&lt;dd&gt;Second definition – part 1&lt;/dd&gt;
+&lt;dd&gt;Second definition – part 2&lt;/dd&gt;
+&lt;/dl&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-3-6"><h2><span class="sec-num">3.6</span>Nested List</h2><p>A list inside another list.</p>
+<div class="tryit" id="try-6">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Nested list</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;ol&gt;
+&lt;li&gt;IT
+  &lt;ul&gt;
+  &lt;li&gt;DB&lt;/li&gt;
+  &lt;li&gt;NW&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Business&lt;/li&gt;
+&lt;/ol&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_images.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Images<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_blocks.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Block &amp; Inline<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_links.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Links<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_filepaths.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML File Paths<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_lists.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Lists<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_lists_unordered.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>Unordered Lists<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_lists_ordered.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>Ordered Lists<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_lists_other.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>Description Lists<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch02.html"><small>&larr; Previous</small>Chapter 2</a><a class="pn next" href="ch04.html"><small>Next &rarr;</small>Chapter 4</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

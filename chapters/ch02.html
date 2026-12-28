@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 2: Getting started with HTML5 | Web Development I</title>
+<meta name="description" content="Chapter 2 of Web Development I: Getting started with HTML5">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html" class="on"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch02.html</div>
+<p class="ch-kicker mono">Chapter 02</p><h1>Getting started with HTML5</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Introduction of HTML5</li><li>HTML Basics. Creating a simple page</li><li>Heading</li><li>Paragraphs</li><li>HTML comment</li><li>Text formatting</li><li>Some special characters</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-2-1"><span class="mono">2.1</span> Introduction to HTML5</a></li><li><a href="#s-2-2"><span class="mono">2.2</span> Heading</a></li><li><a href="#s-2-3"><span class="mono">2.3</span> Paragraph</a></li><li><a href="#s-2-4"><span class="mono">2.4</span> HTML Comment</a></li><li><a href="#s-2-5"><span class="mono">2.5</span> Text Formatting</a></li><li><a href="#s-2-6"><span class="mono">2.6</span> Some special characters</a></li></ol></nav>
+<section class="sec" id="s-2-1"><h2><span class="sec-num">2.1</span>Introduction to HTML5</h2><h3>Basic Structure of an HTML5 Document</h3>
+<div class="dg struct"><pre class="mono">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    .
+  &lt;/head&gt;
+  &lt;body&gt;
+    .
+  &lt;/body&gt;
+&lt;/html&gt;</pre><ul class="struct-notes"><li><b>&lt;!DOCTYPE html&gt;</b> DOCTYPE declaration</li><li><b>&lt;head&gt; ... &lt;/head&gt;</b> head element</li><li><b>&lt;body&gt; ... &lt;/body&gt;</b> body element</li><li><b>&lt;html&gt; ... &lt;/html&gt;</b> document tree</li></ul></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Tag</th><th>Meaning</th></tr></thead><tbody><tr><td><code>&lt;!DOCTYPE&gt;</code></td><td>Defines the HTML version used in the document. In this case it is HTML5.</td></tr><tr><td><code>&lt;html&gt;</code></td><td>Opens the page. No markup should come after the closing tag (<code>&lt;/html&gt;</code>). The lang attribute declares the primary language of the page using the ISO language codes (en for English).</td></tr><tr><td><code>&lt;head&gt;</code></td><td>Opens the head section, which does not appear in the main browser window but mainly contains information about the HTML document, called metadata. It can also contain imports from external stylesheets and scripts. The closing tag is <code>&lt;/head&gt;</code>.</td></tr><tr><td><code>&lt;meta&gt;</code></td><td>Gives the browser some metadata about the document. The charset attribute declares the character encoding. Modern HTML documents should always use UTF-8, even though it is not a requirement. In HTML, the <code>&lt;meta&gt;</code> tag does not require a closing tag.</td></tr><tr><td><code>&lt;title&gt;</code></td><td>The title of the page. Text written between this opening and the closing tag (<code>&lt;/title&gt;</code>) will be displayed on the tab of the page or in the title bar of the browser.</td></tr><tr><td><code>&lt;body&gt;</code></td><td>Opens the part of the document displayed to users, i.e. all the visible or audible content of a page. No content should be added after the closing tag <code>&lt;/body&gt;</code>.</td></tr><tr><td><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code></td><td>Defining a heading</td></tr><tr><td><code>&lt;p&gt;</code></td><td>Represents a common paragraph of text.</td></tr></tbody></table></div>
+<h3>Declaring the Language of the Document</h3>
+<p>It&#x27;s a good practice to declare the primary language of the document in the html element:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;html lang=&quot;en&quot;&gt;</code></pre></div>
+<p>The <code>&lt;html lang=&quot;en&quot;&gt;</code> only specifies the language code of the page meaning en or English is used for all the text on the page.</p></section><section class="sec" id="s-2-2"><h2><span class="sec-num">2.2</span>Heading</h2><h3>Headings and Line Breaks</h3>
+<p>Defining a heading:</p>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Headings</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<p><code>&lt;br&gt;</code> is used to insert single line breaks in a text.</p></section><section class="sec" id="s-2-3"><h2><span class="sec-num">2.3</span>Paragraph</h2><h3>Creating a simple page</h3>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: A simple page</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;title&gt;Page Title&lt;/title&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h2&gt;My Website&lt;/h2&gt;
+&lt;p&gt;Welcome to my page&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-2-4"><h2><span class="sec-num">2.4</span>HTML Comment</h2><ul class="pts"><li>HTML comments can be used to leave notes to yourself or other developers about a specific point in code.</li><li>Comments in HTML start with <code>&lt;!--</code> and end with <code>--&gt;</code></li><li>Comments are not displayed in the browsers.</li></ul>
+<div class="tryit" id="try-3">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: HTML comment</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!-- This is an example--&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-2-5"><h2><span class="sec-num">2.5</span>Text Formatting</h2><h3>Highlight Text</h3>
+<p>The <code>&lt;mark&gt;</code> element is new in HTML5 and is used to mark or highlight text in a document.</p>
+<h3>Bold Text</h3>
+<p>To bold text, use the <code>&lt;strong&gt;</code> or <code>&lt;b&gt;</code> tags:</p>
+<div class="tryit" id="try-4">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Bold text</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;strong&gt;Bold Text Here&lt;/strong&gt;
+&lt;b&gt;Bold Text Here&lt;/b&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Italic Text</h3>
+<p>To italicize text, use the <code>&lt;em&gt;</code> or <code>&lt;i&gt;</code> tags:</p>
+<div class="tryit" id="try-5">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Italic text</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;em&gt;Italicized Text Here&lt;/em&gt;
+&lt;i&gt;Italicized Text Here&lt;/i&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Underlined Text</h3>
+<div class="tryit" id="try-6">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Underlined text</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;u&gt; underlined text &lt;/u&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Inserted, Deleted, or Stricken</h3>
+<ul class="pts"><li>To mark text as inserted, use the <code>&lt;ins&gt;</code> tag. Browsers will usually underline inserted text.</li><li>To mark text as deleted, use the <code>&lt;del&gt;</code> tag. Browsers will usually strike a line through deleted text.</li><li>To display the text with a line through it <code>&lt;s&gt;</code> tag is used.</li></ul>
+<div class="tryit" id="try-7">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Inserted, deleted and stricken</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;ins&gt;New Text&lt;/ins&gt;
+&lt;del&gt;Deleted Text&lt;/del&gt;
+&lt;s&gt;Text here&lt;/s&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Quotation</h3>
+<p>To indicate short quotations, use the <code>&lt;q&gt;</code> tag.</p>
+<div class="tryit" id="try-8">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Quotation</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;q&gt;Text here&lt;/q&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Superscript and Subscript</h3>
+<p>The <code>&lt;sup&gt;</code> tag defines superscripted text. The <code>&lt;sub&gt;</code> tag defines subscripted text.</p>
+<div class="tryit" id="try-9">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Superscript and subscript</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">Example for &lt;sup&gt;superscript&lt;/sup&gt; text
+Example for &lt;sub&gt;subscript&lt;/sub&gt; text</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-2-6"><h2><span class="sec-num">2.6</span>Some special characters</h2><h3>Common Special Characters</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Character description</th><th>Entity name</th><th>Result</th></tr></thead><tbody><tr><td>Euro</td><td><code>&amp;euro;</code></td><td>€</td></tr><tr><td>Dollar</td><td><code>&amp;dollar;</code></td><td>$</td></tr><tr><td>Copyright</td><td><code>&amp;copy;</code></td><td>©</td></tr><tr><td>Registered</td><td><code>&amp;reg;</code></td><td>®</td></tr><tr><td>Trademark</td><td><code>&amp;trade;</code></td><td>™</td></tr><tr><td>Phone</td><td><code>&amp;phone;</code></td><td>☎</td></tr><tr><td>Non breaking space</td><td><code>&amp;nbsp;</code></td><td></td></tr></tbody></table></div>
+<div class="tryit" id="try-10">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Special characters</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&amp;euro; &amp;dollar; &amp;copy; &amp;reg; &amp;trade; &amp;phone;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_basic.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Basic<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_elements.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Elements<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_headings.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Headings<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_paragraphs.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Paragraphs<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_comments.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Comments<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_formatting.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Formatting<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_quotation_elements.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Quotations<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_entities.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Entities<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch01.html"><small>&larr; Previous</small>Chapter 1</a><a class="pn next" href="ch03.html"><small>Next &rarr;</small>Chapter 3</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

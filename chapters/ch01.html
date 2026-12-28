@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 1: Introduction to Web Design | Web Development I</title>
+<meta name="description" content="Chapter 1 of Web Development I: Introduction to Web Design">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html" class="on"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch01.html</div>
+<p class="ch-kicker mono">Chapter 01</p><h1>Introduction to Web Design</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>World Wide Web</li><li>Web Browser</li><li>Web Server</li><li>Uniform Resource Locator</li><li>Planning a Website</li><li>Wireframe and Sitemap</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-1-1"><span class="mono">1.1</span> World Wide Web</a></li><li><a href="#s-1-2"><span class="mono">1.2</span> Web Browser</a></li><li><a href="#s-1-3"><span class="mono">1.3</span> Web Server</a></li><li><a href="#s-1-4"><span class="mono">1.4</span> Uniform Resource Locator</a></li><li><a href="#s-1-5"><span class="mono">1.5</span> Planning a Website</a></li><li><a href="#s-1-6"><span class="mono">1.6</span> Wireframe and Sitemap</a></li></ol></nav>
+<section class="sec" id="s-1-1"><h2><span class="sec-num">1.1</span>World Wide Web</h2><h3>World Wide Web (WWW)</h3>
+<p>The World Wide Web (WWW), commonly known as the Web, or W3 is an information system enabling documents and other web resources to be accessed over the Internet. These documents are interconnected by means of hyperlinks that users click on for information.</p>
+<p>It was invented by Tim Berners-Lee at CERN in 1989 and opened to the public in 1991.</p>
+<p>The Web gives users access to a vast array of documents that are connected to each other by means of hyperlinks.</p>
+<h3>Webpages and Websites</h3>
+<ul class="pts"><li>The web consists of a collection of linked files known as <strong>webpages</strong>.</li><li>A <strong>website</strong> is a related collection of webpages created and maintained by a person, company, educational institution, or other organization.</li><li>A <strong>home page</strong> is the first document users see when they access a website.</li></ul></section><section class="sec" id="s-1-2"><h2><span class="sec-num">1.2</span>Web Browser</h2><p>A web browser (also referred to as an Internet browser or simply a browser) is application software for accessing the World Wide Web or a local website.</p>
+<p>When a user requests a web page from a particular website, the web browser retrieves its files from a web server and then graphically renders the page on the user&#x27;s screen.</p>
+<h3>Examples of Web Browser</h3>
+<p>Common web browsers include Microsoft Edge, Internet Explorer, Google Chrome, Mozilla Firefox and Apple Safari.</p>
+<div class="chips"><span class="chip">Microsoft Edge</span><span class="chip">Internet Explorer</span><span class="chip">Google Chrome</span><span class="chip">Mozilla Firefox</span><span class="chip">Apple Safari</span></div></section><section class="sec" id="s-1-3"><h2><span class="sec-num">1.3</span>Web Server</h2><p>A web server is a computer system capable of delivering web content to end users over the internet via a web browser.</p>
+<p>The communication between a web server or browser and the end user takes place using Hypertext Transfer Protocol (HTTP). The primary role of a web server is to store, process, and deliver requested information or webpages to end users.</p>
+<p>Examples: Apache Web Server, Microsoft&#x27;s Internet Information Services (IIS), Nginx, Apache Tomcat.</p>
+<h3>Web Server Communication</h3>
+<div class="dg flow"><div class="node"><span class="ico">&#128187;</span>Web Browsers</div>
+<div class="arrows"><span>Request &rarr;</span><span>&larr; Response</span></div><div class="node cloud"><span class="ico">&#9729;</span>Internet</div>
+<div class="arrows"><span>Request &rarr;</span><span>&larr; Response</span></div><div class="node"><span class="ico">&#128421;</span>Web Servers</div></div></section><section class="sec" id="s-1-4"><h2><span class="sec-num">1.4</span>Uniform Resource Locator</h2><p>A Uniform Resource Locator (URL) is the address of a document or other file accessible on the Internet.</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>http://www.cengagebrain.com/shop/index.html</code></pre></div>
+<ul class="pts"><li>It is also referred to as a web address.</li><li>Most web browsers display the URL of a web page above the page in an address bar.</li></ul></section><section class="sec" id="s-1-5"><h2><span class="sec-num">1.5</span>Planning a Website</h2><ul class="pts"><li><strong>Purpose of the website</strong>: the purpose of a commercial business website is related to the goal of selling products or services.</li><li><strong>Target Audience</strong>: the people who use the website are known as the target audience. Knowing their general demographic background will help to design a website appropriate for them. E.g. jam.com vs www.udemy.com</li><li><strong>Multiplatform Display</strong>: a responsive design of a website must be created that provides an optimal viewing experience across a range of devices.</li></ul></section><section class="sec" id="s-1-6"><h2><span class="sec-num">1.6</span>Wireframe and Sitemap</h2><h3>Wireframe</h3>
+<ul class="pts"><li>A wireframe is a simple, visual guide that clearly identifies the location of main webpage elements.</li><li><strong>Active white space</strong> is an area on the page that is intentionally left blank for a better structure and layout.</li><li><strong>Passive white space</strong> is the space between content areas.</li><li>White space helps a user focus on one part of the page.</li></ul>
+<div class="dg wire"><div class="wf-row"><div class="wf b">Logo</div><div class="wf b grow">Navigation</div></div>
+<div class="wf b">Banner</div><div class="wf-row"><div class="wf b small">Image</div><div class="wf b grow tall">Text area</div><div class="wf b small">Article</div></div>
+<div class="wf b">Footer</div><p class="dg-cap">A wireframe identifies the location of the main webpage elements.</p></div>
+<h3>Sitemap</h3>
+<ul class="pts"><li>A site map is a planning tool that lists or displays all the pages on a website and indicates how they are related to each other.</li><li>It shows the structure of a website.</li></ul>
+<p>A <strong>linear</strong> website structure connects webpages in a straight line.</p>
+<div class="dg sitemap lin"><div class="pg home">Home Page</div><span class="lk">&harr;</span><div class="pg">Training module 1</div><span class="lk">&harr;</span><div class="pg">Training module 2</div><span class="lk">&harr;</span><div class="pg">Training module 3</div><p class="dg-cap">Linear structure</p></div>
+<p>In a variation of a linear website structure, each page can include a link to the home page of the website.</p>
+<div class="dg sitemap"><div class="pg home">Home Page</div><div class="fan">&#8601; &#8595; &#8600;</div><div class="lin"><div class="pg">Training module 1</div><span class="lk">&harr;</span><div class="pg">Training module 2</div><span class="lk">&harr;</span><div class="pg">Training module 3</div></div><p class="dg-cap">Linear structure with home page links</p></div>
+<p>A <strong>hierarchical</strong> website connects webpages in a treelike structure.</p>
+<div class="dg sitemap"><div class="pg home">Home Page</div><div class="fan">&#8601; &#8595; &#8600;</div><div class="tree"><div class="col"><div class="pg">Training module 1 introduction</div><span class="lk">&#8595;</span><div class="pg">Training module 1 page 1</div><span class="lk">&#8595;</span><div class="pg">Training module 1 page 2</div></div><div class="col"><div class="pg">Training module 2 introduction</div><span class="lk">&#8595;</span><div class="pg">Training module 2 page 1</div><span class="lk">&#8595;</span><div class="pg">Training module 2 page 2</div></div><div class="col"><div class="pg">Training module 3 introduction</div><span class="lk">&#8595;</span><div class="pg">Training module 3 page 1</div><span class="lk">&#8595;</span><div class="pg">Training module 3 page 2</div></div></div><p class="dg-cap">Hierarchical structure</p></div>
+<p>A <strong>webbed</strong> website structure has no set organization.</p>
+<div class="dg sitemap"><div class="web"><div class="pg">Training module 1 page 1</div><div class="pg home">Home Page</div><div class="pg">Training module 2 page 1</div><div class="pg">Training module 1 introduction</div><div class="pg empty"></div><div class="pg">Training module 2 introduction</div><div class="pg">Training module 1 page 2</div><div class="pg">Training module 3 introduction</div><div class="pg">Training module 2 page 2</div><svg class="web-lines" viewBox="0 0 300 300" preserveAspectRatio="none"><path d="M50 50 L150 50 L250 50 M50 50 L50 150 L50 250 M250 50 L250 150 L250 250 M150 50 L150 250 M50 150 L150 250 L250 150 M50 250 L150 250 L250 250 M50 50 L250 250 M250 50 L50 250"/></svg></div><p class="dg-cap">Webbed structure</p></div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_intro.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Introduction<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_urlencode.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML URL Encoding<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_responsive.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Responsive<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><span></span><a class="pn next" href="ch02.html"><small>Next &rarr;</small>Chapter 2</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

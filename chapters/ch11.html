@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 11: Introduction to JavaScript | Web Development I</title>
+<meta name="description" content="Chapter 11 of Web Development I: Introduction to JavaScript">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html" class="on"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch11.html</div>
+<p class="ch-kicker mono">Chapter 11</p><h1>Introduction to JavaScript</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Incorporating JavaScript</li><li>Where to add JavaScript</li><li>JavaScript HTML DOM Elements</li><li>Changing HTML Style</li><li>Display Possibilities</li><li>document.write()</li><li>Popup boxes</li><li>Variables and Operators</li><li>Conditional Statement</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-11-1"><span class="mono">11.1</span> What is JavaScript?</a></li><li><a href="#s-11-2"><span class="mono">11.2</span> Writing output to a Web page</a></li><li><a href="#s-11-3"><span class="mono">11.3</span> Variables and Operators</a></li><li><a href="#s-11-4"><span class="mono">11.4</span> JavaScript Popup Boxes</a></li><li><a href="#s-11-5"><span class="mono">11.5</span> Conditional Statements</a></li><li><a href="#s-11-6"><span class="mono">11.6</span> Hiding JavaScript and Comments</a></li></ol></nav>
+<section class="sec" id="s-11-1"><h2><span class="sec-num">11.1</span>What is JavaScript?</h2><ul class="pts"><li>JavaScript is a scripting language. (A scripting language is a lightweight programming language.)</li><li>JavaScript is an object-based language and as such, many of its components are themselves objects.</li><li>JavaScript was designed to add interactivity to HTML pages.</li><li>Everyone can use JavaScript without purchasing a license.</li></ul>
+<h3>Purpose of JavaScript</h3>
+<p>JavaScript is used in Web pages to:</p>
+<ul class="pts"><li>Add dynamic objects into an HTML page (DHTML)</li><li>React to events</li><li>Read and write HTML elements</li><li>Validate input data in a form</li><li>Detect the visitor&#x27;s browser</li><li>Create cookies</li></ul>
+<h3>How JavaScript works?</h3>
+<ul class="pts"><li>The Web browser runs a JavaScript program when the Web page is first loaded, or in response to an event.</li><li>A JavaScript program can be placed anywhere within the HTML file, using the <code>&lt;script&gt;</code> tag.</li><li>JavaScript programs can either be placed directly into the HTML file or they can be saved in external files.</li></ul></section><section class="sec" id="s-11-2"><h2><span class="sec-num">11.2</span>Writing output to a Web page</h2><p>The <code>document.write()</code> method is used in JavaScript to print text to a Web page:</p>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: document.write()</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+document.write(&quot;Oman&quot;);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Ending statements with a semicolon?</h3>
+<ul class="pts"><li>With traditional programming languages, like C++ and Java, each code statement has to end with a semicolon (;).</li><li>But in general, in JavaScript, semicolons are optional! However, semicolons are required if you want to put more than one statement on a single line.</li></ul>
+<h3>How to put JavaScript into an HTML page?</h3>
+<p>Method I - JavaScript between <code>&lt;head&gt;</code> tags:</p>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: JavaScript in the head</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+    &lt;head&gt;
+        &lt;script&gt;
+            document.write(&quot;JavaScript works in head section!&quot;);
+        &lt;/script&gt;
+     &lt;/head&gt;
+     &lt;body&gt;  &lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<p>Method II - JavaScript within the <code>&lt;body&gt;</code> tags:</p>
+<div class="tryit" id="try-3">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: JavaScript in the body</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+    &lt;head&gt;&lt;/head&gt;
+    &lt;body&gt;
+        &lt;script&gt;
+            document.write(&quot; JavaScript works in body section!&quot;);
+        &lt;/script&gt;
+    &lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>HTML tags inside document.write()</h3>
+<p>It is possible to include HTML inside <code>document.write()</code>.</p>
+<div class="tryit" id="try-4">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: HTML inside document.write()</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+document.write(&quot;&lt;h2&gt;Hello World!&lt;/h2&gt;&lt;p&gt;Have a nice day!&lt;/p&gt;&quot;);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-11-3"><h2><span class="sec-num">11.3</span>Variables and Operators</h2><h3>JavaScript Variables</h3>
+<ul class="pts"><li>Working with Variables &amp; Data: a variable is a named container used to store data.</li><li>Each variable has a name and stores a value.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>var student = &quot;Ahmed&quot;;
+var age = 10;</code></pre></div>
+<p>Variable names:</p>
+<ul class="pts"><li>Names can contain letters, digits, underscores, and dollar signs.</li><li>Names must begin with a letter, a dollar sign ($) or an underscore (_).</li><li>Names are case sensitive (X is different from x).</li><li>Reserved words (JavaScript keywords) cannot be used as names.</li></ul>
+<h3>Declaring a Variable</h3>
+<p>Variables are declared using var, let or const.</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>var month = &quot;December&quot;;
+let day=10;
+const year=2026;</code></pre></div>
+<ul class="pts"><li>A variable should be declared only once within the same scope.</li><li>Variables declared using const cannot be reassigned.</li><li>Always declare variables before using them. This is considered good programming practice.</li></ul>
+<h3>Data Types</h3>
+<ul class="pts"><li><strong>Numbers</strong>: JavaScript has only one type of number. Numbers can be written with or without decimal places and can be positive or negative.</li><li><strong>Strings</strong>: a string (or a text string) is a series of characters. Strings are written with either single or double quotes.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>var salary = 500;
+var negNum = -1.96;
+var x=34.00
+
+var empty = &quot;&quot;;
+var emp_name = &#x27;Abraham&#x27;;
+var dept= &quot;IT&quot;;
+var emp_id = &quot;2727&quot;;</code></pre></div>
+<h3>Example</h3>
+<div class="tryit" id="try-5">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: JavaScript variables</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;body&gt;
+&lt;h1&gt;JavaScript Variables&lt;/h1&gt;
+&lt;p&gt;In this example, x, y, and z are variables.&lt;/p&gt;
+&lt;script&gt;
+var x = 5;
+var y = 6;
+var z = x + y;
+document.write(z);
+&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>JavaScript Arithmetic Operators</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Operator</th><th>Description</th><th>Example</th><th>Result</th></tr></thead><tbody><tr><td>+</td><td>Addition</td><td>x=2, y=2, x+y</td><td>4</td></tr><tr><td>-</td><td>Subtraction</td><td>x=5, y=2, x-y</td><td>3</td></tr><tr><td>*</td><td>Multiplication</td><td>x=5, y=4, x*y</td><td>20</td></tr><tr><td>/</td><td>Division</td><td>15/5 and 5/2</td><td>3 and 2.5</td></tr></tbody></table></div>
+<h3>Variable</h3>
+<ul class="pts"><li>You can declare many variables in one statement.</li><li>Start the statement with var and separate the variables by commas.</li><li>A variable&#x27;s value can change during program execution, but a variable stores one value at a time.</li></ul>
+<div class="tryit" id="try-6">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Many variables (output: 10)</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var x, y, z;
+x = 2;
+x = 10;
+y = x - 5;
+z = y * 2;
+document.write(z);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>The + Operator</h3>
+<ul class="pts"><li>The + operator performs the action of adding or combining two elements.</li><li>The + operator can also be used to add string variables or text values together.</li></ul>
+<div class="tryit" id="try-7">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Adding strings (result: What a very nice day)</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var txt1,txt2,txt3;
+txt1 = &quot;What a very&quot;;
+txt2 = &quot; nice day&quot;;
+txt3 = txt1+txt2;
+document.write(txt3);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<ul class="pts"><li>The + operator can also be used to add Strings and Numbers.</li><li>Adding two numbers will return the sum, but adding a number and a string will return a string. If you add a number and a string, the result will be a string.</li></ul>
+<div class="tryit" id="try-8">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Adding strings and numbers</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var x,y,z;
+x= 5 + 5;
+y=&quot;5&quot; + 5;
+z=&quot;Hello&quot; + 5;
+document.write(&quot;x = &quot; + x + &quot;&lt;br&gt;&quot;);
+document.write(&quot;y = &quot; + y + &quot;&lt;br&gt;&quot;);
+document.write(&quot;z = &quot; + z + &quot;&lt;br&gt;&quot;);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>A JavaScript program using variables</h3>
+<p>The + operator can also be used to display output in <code>document.write()</code>.</p>
+<div class="tryit" id="try-9">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Variables, operators and expressions</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+    &lt;script&gt;
+        var s1=12;
+        var s2=28;
+        var s3=&quot;Sum&quot;;
+        var result=s1+s2;
+        document.write(s3 + &quot; of &quot; + s1 + &quot; and &quot; + s2 + &quot; is &quot; +result);
+    &lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Usage of Variables, Operators and Expressions in JavaScript&lt;/h1&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-11-4"><h2><span class="sec-num">11.4</span>JavaScript Popup Boxes</h2><h3>1. Alert Box</h3>
+<p>An alert box is often used if you want to make sure information comes through to the user. When an alert box pops up, the user will have to click &quot;OK&quot; to proceed.</p>
+<div class="tryit" id="try-10">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Alert box</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+alert(&quot;Hello World!&quot;);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>2. Confirm Box</h3>
+<ul class="pts"><li>A confirm box is often used if you want the user to verify or accept something.</li><li>When a confirm box pops up, the user will have to click either &quot;OK&quot; or &quot;Cancel&quot; to proceed.</li><li>If the user clicks &quot;OK&quot;, the box returns true.</li><li>If the user clicks &quot;Cancel&quot;, the box returns false.</li></ul>
+<div class="tryit" id="try-11">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Confirm box</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var reply= confirm (&quot;Are you sure you want to cancel the order?&quot;);
+if (reply)
+    alert (&quot;Your order has been cancelled&quot;);
+else
+    alert (&quot; Your order has not been cancelled&quot;);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>3. Prompt Box</h3>
+<ul class="pts"><li>A prompt box is often used if you want the user to input a value before entering a page.</li><li>When a prompt box pops up, the user will have to click either &quot;OK&quot; or &quot;Cancel&quot; to proceed after entering an input value.</li><li>If the user clicks &quot;OK&quot;, the box returns the input value.</li><li>If the user clicks &quot;Cancel&quot;, the box returns null.</li></ul>
+<div class="tryit" id="try-12">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Prompt box</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var x;
+x=prompt (&quot;What is your name?&quot;);
+document.write(&quot;Welcome &quot;+ x);
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-11-5"><h2><span class="sec-num">11.5</span>Conditional Statements</h2><ul class="pts"><li>Conditional statements are decision making statements. They are used to perform different actions based on different conditions.</li><li>Use <strong>if</strong> to specify a block of code to be executed, if a specified condition is true.</li><li>Use <strong>else</strong> to specify a block of code to be executed, if the same condition is false.</li></ul>
+<h3>IF Statement Example</h3>
+<div class="tryit" id="try-13">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: if statement</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var mark= 85;
+if(mark&gt;60)
+{
+  alert (&quot;The student has passed&quot;);
+}
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>IF ... ELSE Example</h3>
+<div class="tryit" id="try-14">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: if ... else statement</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+var mark= 52;
+if (mark&lt;60)
+{
+  alert(&quot;The student has failed&quot;);
+}
+else
+{
+  alert(&quot;The student has passed&quot;);
+}
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-11-6"><h2><span class="sec-num">11.6</span>Hiding JavaScript and Comments</h2><h3>Hiding Script from older browsers</h3>
+<ul class="pts"><li>HTML comment tags can be used to hide JavaScript code from older browsers that do not support JavaScript.</li><li>This prevents the JavaScript code from being displayed as plain text in those browsers.</li><li>You can hide the script from these browsers using comment tags:</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;script&gt;
+&lt;!-- Hide from non-JavaScript browsers
+    JavaScript commands
+// Stop hiding from older browsers --&gt;
+&lt;/script&gt;</code></pre></div>
+<h3>Comments in JavaScript</h3>
+<p>The syntax for a single-line comment is:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>// comment text</code></pre></div>
+<p>The syntax of a multi-line comment is:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>/*
+  comment text covering
+  several lines
+*/</code></pre></div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/js/js_intro.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Introduction<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_whereto.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Where To<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_output.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Output<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_variables.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Variables<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_let.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Let<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_const.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Const<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_operators.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Operators<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_arithmetic.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Arithmetic<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_datatypes.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Data Types<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_popup.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Popup Alert<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_if_else.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS If Else<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_comments.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Comments<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch10.html"><small>&larr; Previous</small>Chapter 10</a><a class="pn next" href="ch12.html"><small>Next &rarr;</small>Chapter 12</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

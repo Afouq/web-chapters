@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Try it Editor | Web Development I</title>
+<meta name="description" content="Write HTML, CSS and JavaScript and see the result.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="index.html">Home</a><a href="index.html#chapters">Chapters</a><a href="tryit.html" class="on" aria-current="page">Try it Editor</a><a href="resources.html">Resources</a></nav>
+</header>
+<main class="playground">
+<div class="pg-head"><p class="mono kicker">// try it yourself</p><h1>Try it Editor</h1><p class="muted">Write HTML, CSS and JavaScript on the left and press Run to see the result.</p></div>
+<div class="tryit big" id="playground">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;title&gt;Page Title&lt;/title&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h2&gt;My Website&lt;/h2&gt;
+&lt;p&gt;Welcome to my page&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+</main>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

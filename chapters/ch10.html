@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 10: HTML Iframe | Web Development I</title>
+<meta name="description" content="Chapter 10 of Web Development I: HTML Iframe">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html" class="on"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch10.html</div>
+<p class="ch-kicker mono">Chapter 10</p><h1>HTML Iframe</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Designing webpage with Iframe</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-10-1"><span class="mono">10.1</span> HTML Iframe</a></li><li><a href="#s-10-2"><span class="mono">10.2</span> Iframe - Target for a Link</a></li><li><a href="#s-10-3"><span class="mono">10.3</span> Styling iFrames</a></li></ol></nav>
+<section class="sec" id="s-10-1"><h2><span class="sec-num">10.1</span>HTML Iframe</h2><ul class="pts"><li>An HTML iframe is used to specify a web page within a web page.</li><li>The <code>&lt;iframe&gt;</code> tag specifies an inline frame.</li><li>An inline frame is used to embed another document within the current HTML document, including scrollbars and borders.</li><li>It also allows you to provide an inline frame without using another document, by simply passing the content to the <code>&lt;iframe&gt;</code> via the src attribute.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;iframe src=&quot;URL&quot;&gt; &lt;/iframe&gt;</code></pre></div>
+<p>The URL can either be absolute or relative URL.</p>
+<h3>Iframe attributes</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Attributes</th><th>Details</th></tr></thead><tbody><tr><td>name</td><td>Sets the element&#x27;s name, to be used with an <code>&lt;a&gt;</code> tag to change the frame&#x27;s src</td></tr><tr><td>width</td><td>Sets the element&#x27;s width in pixels or %</td></tr><tr><td>height</td><td>Sets the element&#x27;s height in pixels or %</td></tr><tr><td>src</td><td>Specifies the page that will be displayed in the frame</td></tr></tbody></table></div></section><section class="sec" id="s-10-2"><h2><span class="sec-num">10.2</span>Iframe - Target for a Link</h2><ul class="pts"><li>An iframe can be used as the target frame for a link.</li><li>The target attribute of the link must refer to the name attribute of the iframe.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;iframe src=&quot;webpage.html&quot; name=&quot;myiframe&quot;&gt; &lt;/iframe&gt;
+&lt;a href=&quot;different_webpage.html&quot; target=&quot;myiframe&quot;&gt;Change the iframe content to different_webpage.html&lt;/a&gt;</code></pre></div>
+<h3>HTML code for iFrame Example</h3>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: iFrame example</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;body&gt;
+        &lt;h2&gt;iFrame Example&lt;/h2&gt;
+        &lt;iframe src=&quot;https://www.timesofoman.com&quot; height=&quot;600px&quot; width=&quot;100%&quot; name=&quot;f1&quot;&gt; &lt;/iframe&gt;
+        &lt;p&gt;&lt;a href=&quot;hello.html&quot; target=&quot;f1&quot;&gt;Hello Page&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;a href=&quot;https://www.shct.edu.om&quot; target=&quot;f1&quot;&gt;UTAS-Shinas Website&lt;/a&gt;&lt;/p&gt;
+
+        &lt;p&gt;&lt;a href=&quot;video.mp4&quot; target=&quot;f1&quot;&gt;Video Playback&lt;/a&gt;&lt;/p&gt;
+   &lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-10-3"><h2><span class="sec-num">10.3</span>Styling iFrames</h2><p>Changing size, style, and color of border:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;iframe src=&quot;demo_iframe.html&quot;
+  style=&quot;border:5px double red;&quot;&gt; &lt;/iframe&gt;</code></pre></div>
+<p>With no border:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;iframe src=&quot;demo_iframe.html&quot;
+  style=&quot;border:none;&quot;&gt; &lt;/iframe&gt;</code></pre></div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_iframe.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Iframes<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch09.html"><small>&larr; Previous</small>Chapter 9</a><a class="pn next" href="ch11.html"><small>Next &rarr;</small>Chapter 11</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

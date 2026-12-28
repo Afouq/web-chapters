@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 9: Creating HTML Forms | Web Development I</title>
+<meta name="description" content="Chapter 9 of Web Development I: Creating HTML Forms">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html" class="on"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch09.html</div>
+<p class="ch-kicker mono">Chapter 09</p><h1>Creating HTML Forms</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Creating Forms</li><li>HTML Form Elements</li><li>HTML Input Attributes</li><li>Styling the Form</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-9-1"><span class="mono">9.1</span> Creating Forms</a></li><li><a href="#s-9-2"><span class="mono">9.2</span> HTML Form Elements</a></li><li><a href="#s-9-3"><span class="mono">9.3</span> HTML Input Attributes</a></li><li><a href="#s-9-4"><span class="mono">9.4</span> Styling the Form</a></li></ol></nav>
+<section class="sec" id="s-9-1"><h2><span class="sec-num">9.1</span>Creating Forms</h2><h3>Form Element</h3>
+<p>The HTML <code>&lt;form&gt;</code> element defines a form that is used to collect user input. Syntax:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;form&gt;
+.
+form elements
+.
+&lt;/form&gt;</code></pre></div>
+<ul class="pts"><li>An HTML form contains form elements.</li><li>Form elements are different types of input elements, like text fields, checkboxes, radio buttons, submit buttons, and more.</li></ul>
+<h3>The &lt;input&gt; Element</h3>
+<ul class="pts"><li>The <code>&lt;input&gt;</code> element is the most important form element.</li><li>The <code>&lt;input&gt;</code> element can be displayed in several ways, depending on the type attribute.</li></ul></section><section class="sec" id="s-9-2"><h2><span class="sec-num">9.2</span>HTML Form Elements</h2><h3>HTML Input Types</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Input type</th><th>Description</th></tr></thead><tbody><tr><td><code>&lt;input type=&quot;text&quot;&gt;</code></td><td>Defines a single line text input field</td></tr><tr><td><code>&lt;input type=&quot;password&quot;&gt;</code></td><td>Defines a password field</td></tr><tr><td><code>&lt;input type=&quot;email&quot;&gt;</code></td><td>Is used for input fields that should contain an e-mail address</td></tr><tr><td><code>&lt;input type=&quot;radio&quot;&gt;</code></td><td>Defines a radio button</td></tr><tr><td><code>&lt;input type=&quot;checkbox&quot;&gt;</code></td><td>Defines a checkbox</td></tr><tr><td><code>&lt;input type=&quot;file&quot;&gt;</code></td><td>Defines a file upload box with a browse button</td></tr><tr><td><code>&lt;input type=&quot;date&quot;&gt;</code></td><td>Is used for input fields that should contain a date</td></tr><tr><td><code>&lt;input type=&quot;number&quot;&gt;</code></td><td>Defines a numeric input field</td></tr><tr><td><code>&lt;input type=&quot;submit&quot;&gt;</code></td><td>Defines a button for submitting form data to a form-handler</td></tr><tr><td><code>&lt;input type=&quot;reset&quot;&gt;</code></td><td>Defines a reset button that will reset all form values to their default values</td></tr></tbody></table></div>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Tag</th><th>Description</th></tr></thead><tbody><tr><td><code>&lt;form&gt;</code></td><td>Defines an HTML form for user input</td></tr><tr><td><code>&lt;input&gt;</code></td><td>Defines an input control</td></tr><tr><td><code>&lt;textarea&gt;</code></td><td>Defines a multiline input control (text area)</td></tr><tr><td><code>&lt;fieldset&gt;</code></td><td>Groups related elements in a form</td></tr><tr><td><code>&lt;legend&gt;</code></td><td>Defines a caption for a <code>&lt;fieldset&gt;</code> element</td></tr><tr><td><code>&lt;select&gt;</code></td><td>Defines a drop-down list</td></tr></tbody></table></div>
+<h3>The &lt;select&gt; Element</h3>
+<ul class="pts"><li>The <code>&lt;select&gt;</code> element defines a drop-down list.</li><li>Use the size attribute to specify the number of visible values.</li><li>Use the name attribute to reference the form data after the form is submitted.</li><li>The <code>&lt;option&gt;</code> elements define an option that can be selected.</li><li>Each <code>&lt;option&gt;</code> element should have a value attribute containing the data value to submit to the server.</li><li>Selected attribute specifies that an option should be pre-selected when the page loads.</li></ul>
+<h3>The &lt;textarea&gt; Element</h3>
+<ul class="pts"><li>This element defines a multi-line input field.</li><li>This element is often used in the Form to collect user inputs like comments or reviews.</li><li>The rows attribute specifies the visible number of lines in a text area.</li><li>The cols attribute specifies the visible width of a text area.</li><li>The name attribute is needed to reference the form data after the form is submitted.</li></ul>
+<h3>HTML &lt;fieldset&gt; tag</h3>
+<ul class="pts"><li>The <code>&lt;fieldset&gt;</code> tag is used to group related elements in a form.</li><li>The <code>&lt;fieldset&gt;</code> tag draws a box around the related elements.</li><li>The <code>&lt;legend&gt;</code> tag defines a caption for the <code>&lt;fieldset&gt;</code> element.</li></ul></section><section class="sec" id="s-9-3"><h2><span class="sec-num">9.3</span>HTML Input Attributes</h2><h3>Attributes for &lt;input&gt;</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody><tr><td>placeholder</td><td>Specifies a hint that describes the expected value of an input field (a sample value or a short description of the format).</td></tr><tr><td>maxlength</td><td>Defines the maximum number of characters that can be entered in the <code>&lt;input&gt;</code> element.</td></tr><tr><td>required</td><td>Specifies that an input field must be filled out before submitting the form.</td></tr><tr><td>autofocus</td><td>Specifies that an input field should automatically get focus when the page loads.</td></tr><tr><td>size</td><td>Specifies the width of the <code>&lt;input&gt;</code>.</td></tr><tr><td>value</td><td>Specifies the initial value for an input field.</td></tr><tr><td>name</td><td>Specifies the name of an input element.</td></tr><tr><td>checked</td><td>Specifies that an <code>&lt;input&gt;</code> element should be pre-selected when the page loads. It can be used with <code>&lt;input type=&quot;radio&quot;&gt;</code> and <code>&lt;input type=&quot;checkbox&quot;&gt;</code>.</td></tr></tbody></table></div></section><section class="sec" id="s-9-4"><h2><span class="sec-num">9.4</span>Styling the Form</h2><h3>Styling Input Fields</h3>
+<p>For styling a specific input type, we can use attribute selectors:</p>
+<ul class="pts"><li><code>input[type=text]</code> - will only select text fields</li><li><code>input[type=password]</code> - will only select password fields</li><li><code>input[type=number]</code> - will only select number fields</li></ul>
+<h3>Bordered Inputs</h3>
+<p>Use the border property to change the border size and color, and use the border-radius property to add rounded corners:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>input[type=text] {
+  border: 2px solid red;
+  border-radius: 14px;
+}</code></pre></div>
+<h3>Colored and padded Inputs</h3>
+<p>Use the background-color property to add a background color to the input, and the color property to change the text color, padding property to add space inside the text field:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>input[type=password] {
+  background-color: #3CBC8D;
+  color: white;
+  padding:10px;
+}</code></pre></div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_forms.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Forms<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_form_elements.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Form Elements<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_form_input_types.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Input Types<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_form_attributes.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Input Attributes<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/css/css_forms.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>CSS Forms<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>CSS Attribute Selectors<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch08.html"><small>&larr; Previous</small>Chapter 8</a><a class="pn next" href="ch10.html"><small>Next &rarr;</small>Chapter 10</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

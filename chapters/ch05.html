@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 5: HTML5 New Elements | Web Development I</title>
+<meta name="description" content="Chapter 5 of Web Development I: HTML5 New Elements">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html" class="on"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch05.html</div>
+<p class="ch-kicker mono">Chapter 05</p><h1>HTML5 New Elements</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>New Semantic/Structural elements</li><li>Header, nav, section, main, footer, article</li><li>Div, aside, details/summary</li><li>Semantic element styling</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-5-1"><span class="mono">5.1</span> New Semantic/Structural elements</a></li><li><a href="#s-5-2"><span class="mono">5.2</span> Header, Nav, Section, Main, Footer, Article</a></li><li><a href="#s-5-3"><span class="mono">5.3</span> Div, Aside, Details/Summary</a></li><li><a href="#s-5-4"><span class="mono">5.4</span> Semantic element styling</a></li></ol></nav>
+<section class="sec" id="s-5-1"><h2><span class="sec-num">5.1</span>New Semantic/Structural elements</h2><h3>Semantic Elements</h3>
+<ul class="pts"><li>A semantic element clearly describes its meaning to both the browser and the developer.</li><li>Semantic elements are important to use because they define the structure of web pages and help screen readers and search engines to read the page correctly.</li></ul>
+<h3>New Semantic Elements</h3>
+<p>HTML5 offers new semantic elements to define different parts of a web page:</p>
+<div class="chips"><span class="chip">&lt;article&gt;</span><span class="chip">&lt;aside&gt;</span><span class="chip">&lt;details&gt;</span><span class="chip">&lt;summary&gt;</span><span class="chip">&lt;footer&gt;</span><span class="chip">&lt;header&gt;</span><span class="chip">&lt;main&gt;</span><span class="chip">&lt;section&gt;</span></div>
+<p>Here is how these semantic elements structure a page:</p>
+<div class="dg sem"><div class="s full">&lt;header&gt;</div><div class="s full">&lt;nav&gt;</div><div class="s-row"><div class="s-col"><div class="s">&lt;section&gt;</div><div class="s">&lt;article&gt;</div></div><div class="s side">&lt;aside&gt;</div></div><div class="s full">&lt;footer&gt;</div></div></section><section class="sec" id="s-5-2"><h2><span class="sec-num">5.2</span>Header, Nav, Section, Main, Footer, Article</h2><h3>Header Element</h3>
+<ul class="pts"><li>The <code>&lt;header&gt;</code> element specifies a header for a document or section.</li><li>The <code>&lt;header&gt;</code> element should be used as a container for introductory content.</li><li>You can have several <code>&lt;header&gt;</code> elements in one document.</li></ul>
+<h3>Nav Element</h3>
+<ul class="pts"><li>The <code>&lt;nav&gt;</code> element defines a set of navigation links.</li><li>The <code>&lt;nav&gt;</code> element is intended only for major blocks of navigation links.</li></ul>
+<h3>Section Element</h3>
+<ul class="pts"><li>The <code>&lt;section&gt;</code> element defines a section in a document.</li><li>According to W3C&#x27;s HTML5 documentation: &quot;A section is a thematic grouping of content, typically with a heading.&quot;</li><li>A home page could normally be split into sections for introduction, content, and contact information.</li></ul>
+<div class="dg sem"><div class="s-row"><div class="s">Header</div><div class="s grow">Navigation</div></div><div class="s wrap"><b>Article</b><div class="s">Section</div><div class="s">Section</div><div class="s">Section</div></div><div class="s full">Footer</div></div>
+<h3>Main Element</h3>
+<ul class="pts"><li>The <code>&lt;main&gt;</code> tag specifies the main content of a document.</li><li>The content inside the <code>&lt;main&gt;</code> element should be unique to the document.</li><li>There must not be more than one <code>&lt;main&gt;</code> element in a document.</li></ul>
+<h3>Footer Element</h3>
+<ul class="pts"><li>The <code>&lt;footer&gt;</code> element specifies a footer for a document or section.</li><li>A <code>&lt;footer&gt;</code> element should contain information about its containing element.</li><li>A footer typically contains the author of the document, copyright information, links to terms of use, contact information, etc.</li><li>You may have several <code>&lt;footer&gt;</code> elements in one document.</li></ul>
+<h3>Article Element</h3>
+<ul class="pts"><li>The <code>&lt;article&gt;</code> element specifies independent, self-contained content.</li><li>An article should make sense on its own, and it should be possible to read it independently from the rest of the web site.</li><li>Examples of where an <code>&lt;article&gt;</code> element can be used: Forum post, Blog post, Newspaper article.</li></ul>
+<div class="dg sem"><div class="s-row"><div class="s">Header</div><div class="s grow">Navigation</div></div><div class="s wrap"><b>Main</b><div class="s">Article</div><div class="s">Article</div><div class="s">Article</div></div><div class="s full">Footer</div></div></section><section class="sec" id="s-5-3"><h2><span class="sec-num">5.3</span>Div, Aside, Details/Summary</h2><h3>Div Element</h3>
+<ul class="pts"><li>The <code>&lt;div&gt;</code> element is a non-semantic element.</li><li>It is used as a container for other HTML elements.</li><li>It is often used to group sections of a web page together.</li><li>When used with CSS, it can be used to style blocks of content.</li></ul>
+<h3>Aside Element</h3>
+<ul class="pts"><li>The <code>&lt;aside&gt;</code> element defines some content aside from the content it is placed in (like a sidebar).</li><li>The <code>&lt;aside&gt;</code> content should be related to the surrounding content.</li></ul>
+<div class="dg sem"><div class="s-row"><div class="s">Header</div><div class="s grow">Navigation</div></div><div class="s wrap"><b>Main</b><div class="s-row s wrap2"><div class="s grow">Article</div><div class="s side">Aside</div></div><div class="s-row s wrap2"><div class="s grow">Article</div><div class="s side">Aside</div></div></div><div class="s full">Footer</div></div>
+<h3>Details and Summary</h3>
+<ul class="pts"><li>The <code>&lt;details&gt;</code> tag specifies additional details that the user can view or hide on demand.</li><li>The <code>&lt;details&gt;</code> tag can be used to create an interactive widget that the user can open and close. Any sort of content can be put inside the <code>&lt;details&gt;</code> tag.</li><li>The content of a <code>&lt;details&gt;</code> element should not be visible unless the open attribute is set.</li><li>The <code>&lt;summary&gt;</code> tag defines a visible heading for the <code>&lt;details&gt;</code> element. The heading can be clicked to view/hide the details.</li></ul>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Details and summary</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;details open&gt;
+&lt;summary&gt;Web browser&lt;/summary&gt;
+&lt;p&gt; A web browser is a software program that allows a user to locate, access, and display web pages.Browsers are used primarily for displaying and accessing websites on the internet.&lt;/p&gt;
+&lt;/details&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-5-4"><h2><span class="sec-num">5.4</span>Semantic element styling</h2><h3>Create Styling for the Elements</h3>
+<p>Applying CSS text properties to Header and Footer:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>header,footer {text-align: center;
+text-transform:uppercase;color:red}</code></pre></div>
+<p>Applying CSS text properties to Aside and Nav element:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>aside{float:right; width:250px; font-style: italic;}
+nav{background-color:yellow;}</code></pre></div>
+<p>Applying CSS text properties to Main element:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>main{border: solid 4px red; border-radius:37px;}</code></pre></div>
+<p>Applying CSS text properties to Section and Article:</p>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>section {background-color:pink; font-weight:bold;
+         text-indent:15px;}
+article{text-indent:30px;}</code></pre></div>
+<h3>Example</h3>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Semantic page with styles</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+header,footer{font-weight:bold;}
+aside{color:blue;float:right;width:150px;}
+nav{background-color:pink;}
+&lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;main style=&quot;border:dotted 3px red;&quot;&gt;
+&lt;header&gt;
+&lt;nav&gt;
+Home    About Us    Sign Up
+&lt;/nav&gt;
+&lt;/header&gt;
+&lt;section&gt;
+&lt;aside&gt;
+&lt;img src=&quot;pic.jpg&quot; height=&quot;100px&quot; width=&quot;90px&quot;&gt;
+&lt;/aside&gt;
+A search engine is a software program or script available through the Internet that searches documents and files for keywords and returns the results of any files containing those keywords. Today, there are many different search engines available on the Internet, each with their own abilities and features.
+&lt;/section&gt;
+
+&lt;section style=&quot;text-transform:capitalize;font-style:italic;&quot;&gt;
+For users, a search engine is accessed through a browser on their computer, smartphone, tablet, or another device. Today, most new browsers use an omnibox, which is a text box at the top of the browser that shows the address and where you can also search on the Internet.
+&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;
+Copyright - W3schools.com&amp;copy;
+&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html5_semantic_elements.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Semantics<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_layout.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Layout<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_div.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Div<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/html/html_details.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Details<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch04.html"><small>&larr; Previous</small>Chapter 4</a><a class="pn next" href="ch06.html"><small>Next &rarr;</small>Chapter 6</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

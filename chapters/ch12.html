@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 12: JavaScript | Web Development I</title>
+<meta name="description" content="Chapter 12 of Web Development I: JavaScript">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html" class="on"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch12.html</div>
+<p class="ch-kicker mono">Chapter 12</p><h1>JavaScript</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Functions, Events</li><li>HTML Forms with JavaScript</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-12-1"><span class="mono">12.1</span> JavaScript Functions</a></li><li><a href="#s-12-2"><span class="mono">12.2</span> HTML Events</a></li><li><a href="#s-12-3"><span class="mono">12.3</span> HTML Form with JavaScript</a></li></ol></nav>
+<section class="sec" id="s-12-1"><h2><span class="sec-num">12.1</span>JavaScript Functions</h2><h3>What is JavaScript Function</h3>
+<ul class="pts"><li>A JavaScript function is a block of code designed to perform a particular task.</li><li>A JavaScript function is executed when something invokes (calls) it.</li></ul>
+<p>Why Functions?</p>
+<ul class="pts"><li>You can reuse code.</li><li>You can use the same code many times with different arguments to produce different results.</li></ul>
+<h3>JavaScript Function Syntax</h3>
+<ul class="pts"><li>A JavaScript function is defined with the function keyword, followed by a name, followed by parentheses ().</li><li>Function names can contain letters, digits, underscores, and dollar signs (same rules as variables).</li><li>The code to be executed by the function is placed inside curly brackets { }.</li><li>Function parameters are listed inside the parentheses () in the function definition.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>function wish()
+{
+    document.write(&quot;Good Morning&quot;);
+}</code></pre></div>
+<h3>Calling a Function Many Times</h3>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Calling a function many times</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;head&gt;
+&lt;script&gt;
+function wish( )
+{
+      document.write(&quot;Good Morning&lt;br&gt;&quot;);
+      document.write(&quot;Have a nice day&lt;br&gt;&lt;br&gt;&quot;);
+}
+wish( );
+document.write(&quot;Practice more &lt;br&gt;&quot;);
+document.write(&quot;Study well&lt;br&gt;&quot;);
+document.write(&quot;Be attentive&lt;br&gt;&lt;br&gt;&quot;);
+wish( );
+&lt;/script&gt;
+&lt;/head&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Example - Function call</h3>
+<p>You need to call the function to execute the code.</p>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Function call (output: Output is 15)</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;script&gt;
+function add( )
+{
+var x=5;
+var y=10;
+var z=x+y;
+document.write(&quot;Output is &quot;+z);
+}
+add( )
+&lt;/script&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>How Does a JavaScript Function Work?</h3>
+<p>The code inside the function will execute when something invokes the function:</p>
+<ul class="pts"><li>When an event occurs (a user clicks a button).</li><li>When it is called from JavaScript code.</li><li>Automatically (self invoked).</li></ul></section><section class="sec" id="s-12-2"><h2><span class="sec-num">12.2</span>HTML Events</h2><ul class="pts"><li>An HTML event can be something the browser does or something a user does.</li><li>Here are some examples of HTML events: an HTML web page has finished loading, an HTML input field was changed, an HTML button was clicked.</li><li>Often, when events happen, you may want to do something.</li></ul>
+<h3>Common Events</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Event Handler</th><th>Description</th></tr></thead><tbody><tr><td>onclick</td><td>When mouse click on an element</td></tr><tr><td>onload</td><td>When the browser finishes the loading of the page</td></tr><tr><td>onmouseover</td><td>When the cursor of the mouse comes over the element</td></tr><tr><td>onmouseout</td><td>The user moves the mouse away from an HTML element</td></tr><tr><td>onsubmit</td><td>When the user submits the form</td></tr></tbody></table></div>
+<h3>Example - onload with body tag</h3>
+<div class="tryit" id="try-3">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: onload event</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function test( )
+{
+     alert(&quot;Welcome to the new Website&quot;);
+}
+&lt;/script&gt;
+&lt;/head&gt;
+&lt;body onload=&quot;test( )&quot;&gt;
+&lt;h1&gt;Enjoy shopping&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-12-3"><h2><span class="sec-num">12.3</span>HTML Form with JavaScript</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td><code>document.myform.t1.value</code></td><td>Access the value entered in the form element t1 inside the form named myform.</td></tr><tr><td><code>parseInt(x)</code></td><td>Converts a string into an integer (whole number).</td></tr><tr><td><code>parseFloat(x)</code></td><td>Converts a string into a floating-point number (a number with decimal places).</td></tr></tbody></table></div>
+<h3>HTML Form with JavaScript - Example</h3>
+<div class="tryit" id="try-4">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Say Hello</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function hi( )
+{
+     var x=document.myform.t1.value;
+     alert(&quot; Hello &quot;+ x );
+}
+&lt;/script&gt; &lt;/head&gt;
+&lt;body&gt;
+&lt;form name=&quot;myform&quot;&gt;
+&lt;h1&gt; Enter Your name&lt;/h1&gt;
+&lt;input type=&quot;text&quot; name=&quot;t1&quot;&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot; value=&quot;Say Hello&quot; onclick=&quot;hi( );&quot;&gt;
+&lt;/form&gt; &lt;/body&gt; &lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>String concatenation in JavaScript</h3>
+<div class="tryit" id="try-5">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Display full name</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function display( )
+{
+ var x,y,result;
+ x=document.myform.t1.value;
+ y=document.myform.t2.value;
+ result = x + &quot; &quot; + y;
+ alert(&quot;Full Name: &quot; + result);
+}
+&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;form name=&quot;myform&quot;&gt;
+&lt;h3&gt; Student Details &lt;/h3&gt;
+First Name:&lt;input type=&quot;text&quot; name=&quot;t1&quot;&gt;&lt;br&gt;&lt;br&gt;
+Last Name:&lt;input type=&quot;text&quot; name=&quot;t2&quot;&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot; value=&quot;Display Name&quot; onclick=&quot;display( );&quot;&gt;
+&lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Converting String Values to Numbers Using parseInt()</h3>
+<div class="tryit" id="try-6">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Shopping bill</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function calc( )
+{
+ var x,y,tot;
+ x=document.myform.t1.value;
+ y=document.myform.t2.value;
+ tot= parseInt(x)+ parseInt(y);
+ alert(&quot;Total Price = &quot;+tot);
+}
+&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;form name=&quot;myform&quot;&gt;
+&lt;h2&gt; Shopping Bill &lt;/h2&gt;
+Item 1 Price :&lt;input type=&quot;text&quot; name=&quot;t1&quot;&gt;&lt;br&gt;&lt;br&gt;
+Item 1 Price :&lt;input type=&quot;text&quot; name=&quot;t2&quot;&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot; value=&quot;Calculate Total&quot; onclick=&quot;calc( );&quot;&gt;
+&lt;/form&gt;&lt;/body&gt;&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Using document.write() after the document is loaded</h3>
+<p>If <code>document.write()</code> is used after an HTML document is loaded, it will delete all existing HTML.</p>
+<div class="tryit" id="try-7">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: document.write() after loading</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function calc( )
+{
+ var x,y,tot;
+ x=document.myform.t1.value;
+ y=document.myform.t2.value;
+ tot= parseInt(x)+ parseInt(y);
+ document.write(&quot;Total Price = &quot;+tot);
+}
+&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;form name=&quot;myform&quot;&gt;
+&lt;h2&gt; Shopping Bill &lt;/h2&gt;
+Item 1 Price :&lt;input type=&quot;text&quot; name=&quot;t1&quot;&gt;&lt;br&gt;&lt;br&gt;
+Item 1 Price :&lt;input type=&quot;text&quot; name=&quot;t2&quot;&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;submit&quot; value=&quot;Calculate Total&quot; onclick=&quot;calc( );&quot;&gt;
+&lt;/form&gt;&lt;/body&gt;&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/js/js_functions.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Functions<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_events.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Events<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_strings.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Strings<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_numbers.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Numbers<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_number_methods.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Number Methods<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/js/js_validation.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>JS Form Validation<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch11.html"><small>&larr; Previous</small>Chapter 11</a><span></span></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

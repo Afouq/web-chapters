@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 7: Responsive Design | Web Development I</title>
+<meta name="description" content="Chapter 7 of Web Development I: Responsive Design">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><canvas id="net"></canvas><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div>
+<span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">&lt;&gt;</span><span class="sym s5">10</span><span class="sym s6">;</span>
+<div class="ghost-wire"><i></i><i></i><i></i><i></i></div></div>
+<header class="top">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span><span>Web Development <b>I</b></span></a>
+<input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../index.html#chapters" class="on" aria-current="page">Chapters</a><a href="../tryit.html">Try it Editor</a><a href="../resources.html">Resources</a></nav>
+</header>
+<div class="layout"><aside class="explorer"><div class="ex-head">EXPLORER</div><div class="ex-folder">&#9662; chapters</div><a href="ch01.html"><span class="fi">&lt;&gt;</span>ch01.html<small>Introduction to Web Design</small></a><a href="ch02.html"><span class="fi">&lt;&gt;</span>ch02.html<small>Getting started with HTML5</small></a><a href="ch03.html"><span class="fi">&lt;&gt;</span>ch03.html<small>Enhancing website with Image, Link and List</small></a><a href="ch04.html"><span class="fi">&lt;&gt;</span>ch04.html<small>Applying CSS styles to web pages</small></a><a href="ch05.html"><span class="fi">&lt;&gt;</span>ch05.html<small>HTML5 New Elements</small></a><a href="ch06.html"><span class="fi">&lt;&gt;</span>ch06.html<small>HTML Media</small></a><a href="ch07.html" class="on"><span class="fi">&lt;&gt;</span>ch07.html<small>Responsive Design</small></a><a href="ch08.html"><span class="fi">&lt;&gt;</span>ch08.html<small>Creating Tables</small></a><a href="ch09.html"><span class="fi">&lt;&gt;</span>ch09.html<small>Creating HTML Forms</small></a><a href="ch10.html"><span class="fi">&lt;&gt;</span>ch10.html<small>HTML Iframe</small></a><a href="ch11.html"><span class="fi">&lt;&gt;</span>ch11.html<small>Introduction to JavaScript</small></a><a href="ch12.html"><span class="fi">&lt;&gt;</span>ch12.html<small>JavaScript</small></a><div class="ex-folder">&#9656; assets</div></aside>
+<main class="chapter">
+<header class="ch-hero glass"><div class="crumbs mono"><a href="../index.html">home</a> / chapters / ch07.html</div>
+<p class="ch-kicker mono">Chapter 07</p><h1>Responsive Design</h1>
+<div class="ch-in"><h2 class="in-title">In This Chapter</h2><ul class="in-list"><li>Responsive web page</li><li>Responsive text</li><li>Responsive image</li></ul></div></header>
+<nav class="toc glass" aria-label="Sections"><p class="toc-title mono">// sections</p><ol><li><a href="#s-7-1"><span class="mono">7.1</span> Responsive web page</a></li><li><a href="#s-7-2"><span class="mono">7.2</span> Responsive Text</a></li><li><a href="#s-7-3"><span class="mono">7.3</span> Responsive Image</a></li></ol></nav>
+<section class="sec" id="s-7-1"><h2><span class="sec-num">7.1</span>Responsive web page</h2><h3>Responsive Design</h3>
+<p>Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge a website, to make it look good on all devices (desktops, tablets, and phones).</p>
+<div class="dg devices"><div class="dev desktop"><div class="mini-site"><i class="h"></i><i></i><i></i><i class="s"></i></div></div><div class="dev tablet"><div class="mini-site"><i class="h"></i><i></i><i></i><i class="s"></i></div></div><div class="dev phone"><div class="mini-site"><i class="h"></i><i></i><i></i><i class="s"></i></div></div><p class="dg-cap">Desktops, tablets and phones</p></div>
+<p>Responsive design is a website development strategy that strives to provide an optimal user experience of a website regardless of the device or browser used.</p>
+<h3>Viewport</h3>
+<ul class="pts"><li>The viewport is the user&#x27;s visible area of a web page.</li><li>The viewport varies with the device and will be smaller on a mobile phone than on a computer screen.</li><li><strong>Setting The Viewport</strong>: using the <code>&lt;meta&gt;</code> tag, designers can take control over the viewport.</li></ul>
+<div class="snippet"><div class="snip-bar"><i></i><i></i><i></i><button class="copy" type="button">Copy</button></div><pre class="hl" data-lang="auto"><code>&lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width,
+initial-scale=1.0&quot;&gt;</code></pre></div>
+<ul class="pts"><li>The <code>&lt;meta&gt;</code> viewport element gives the browser instructions on how to control the page&#x27;s dimensions and scaling.</li><li>The width=device-width part sets the width of the page to follow the screen-width of the device (which will vary depending on the device).</li><li>The initial-scale=1.0 part sets the initial zoom level when the page is first loaded by the browser.</li></ul></section><section class="sec" id="s-7-2"><h2><span class="sec-num">7.2</span>Responsive Text</h2><ul class="pts"><li>The text size can be set with a vw unit, which means the &quot;viewport width&quot;.</li><li>The viewport is the user&#x27;s visible area of a web page.</li><li>The viewport varies with the device, and will be smaller on a mobile phone than on a computer screen.</li></ul>
+<h3>Responsive Text - Example</h3>
+<div class="tryit" id="try-1">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Responsive text</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+h1{font-size:10vw;color:red;}
+p{font-size:5vw;}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Responsive Text&lt;/h1&gt;
+&lt;p&gt;Resize the browser window to see how the text size scales.&lt;/p&gt;
+&lt;p&gt;Use the &quot;vw&quot; unit when sizing the text. 10vw will set the size to 10% of the viewport width.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section><section class="sec" id="s-7-3"><h2><span class="sec-num">7.3</span>Responsive Image</h2><ul class="pts"><li>Responsive images will automatically adjust to fit the size of the screen.</li><li>If the max-width property is set to 100%, the image will scale down if it has to, but never scale up to be larger than its original size.</li><li>If the height property is set to auto, the browser handles the image resizing properly.</li></ul>
+<h3>Responsive Image - Example</h3>
+<div class="tryit" id="try-2">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Responsive image</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;style&gt;
+img{max-width:100%; height:auto;}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;img src=&quot;pic.jpg&quot; height=&quot;250&quot; width=&quot;400&quot;&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div>
+<h3>Responsive Video</h3>
+<div class="tryit" id="try-3">
+<div class="ti-head"><span class="dots"><i></i><i></i><i></i></span><span class="ti-title">Try it Yourself: Responsive video</span>
+<span class="ti-btns"><button type="button" class="run">&#9654; Run</button><button type="button" class="reset">Reset</button><button type="button" class="open">Open in editor</button></span></div>
+<div class="ti-body"><div class="ti-pane ti-code"><div class="pane-label"><span class="mono">index.html</span></div><div class="editor"><pre class="hl" aria-hidden="true"><code></code></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Code editor">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+video{max-width:100%; height: auto;}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;video controls width=&quot;600px&quot;&gt;
+&lt;source src=&quot;movie.mp4&quot;&gt;
+&lt;/video&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea></div></div>
+<div class="ti-pane ti-out"><div class="pane-label"><span class="urlbar">result.html</span></div><iframe title="Result" sandbox="allow-scripts allow-modals"></iframe></div></div>
+</div></section>
+<section class="sec resources" id="resources"><h2><span class="sec-num">&lt;/&gt;</span>Resources</h2><p>References: <a href="https://www.w3schools.com" target="_blank" rel="noopener">http://www.w3schools.com</a></p><ul class="res-list"><li><a href="https://www.w3schools.com/html/html_responsive.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>HTML Responsive<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/css/css_rwd_intro.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>RWD Intro<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/css/css_rwd_viewport.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>RWD Viewport<span class="ext">&#8599;</span></a></li><li><a href="https://www.w3schools.com/css/css_rwd_images.asp" target="_blank" rel="noopener"><span class="w3">W3Schools</span>RWD Images<span class="ext">&#8599;</span></a></li></ul></section>
+<div class="pager"><a class="pn prev" href="ch06.html"><small>&larr; Previous</small>Chapter 6</a><a class="pn next" href="ch08.html"><small>Next &rarr;</small>Chapter 8</a></div>
+</main></div>
+<footer class="site-foot">
+<p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
