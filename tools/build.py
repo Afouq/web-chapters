@@ -48,7 +48,7 @@ def nav(root, active):
 def foot(root):
     return f'''<footer class="site-foot">
 <p><span class="mono">&lt;footer&gt;</span> Web Development I course chapters, built from the course slides. <span class="mono">&lt;/footer&gt;</span></p>
-<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq · Hosted on GitHub Pages</p>
+<p class="muted">Reference: <a href="https://www.w3schools.com" target="_blank" rel="noopener">www.w3schools.com</a> · Created by Afouq</p>
 </footer>
 <script src="{root}assets/js/site.js"></script>
 </body>
